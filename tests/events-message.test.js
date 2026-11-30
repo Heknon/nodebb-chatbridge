@@ -11,6 +11,8 @@ test('classify: core types and Shotef', () => {
 	assert.strictEqual(Events.classify({ type: 'mention' }), 'mention');
 	assert.strictEqual(Events.classify({ type: 'new-topic' }), 'topic');
 	assert.strictEqual(Events.classify({ type: 'shotef', nid: 'shotef:status:42:answered' }), 'ticket_status');
+	assert.strictEqual(Events.classify({ type: 'servicedesk', nid: 'servicedesk:received:42', tid: 42 }), 'request');
+	assert.deepStrictEqual(Events.refs({ type: 'servicedesk', nid: 'servicedesk:received:42', tid: 42, path: '/topic/42' }), { tid: 42, pid: 0 });
 	assert.strictEqual(Events.classify({ type: 'shotef', nid: 'shotef:assign:42:7' }), 'ticket_team');
 	assert.strictEqual(Events.classify({ type: 'follow' }), 'other');
 	assert.strictEqual(Events.classify(null), 'other');

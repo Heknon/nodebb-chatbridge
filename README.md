@@ -11,6 +11,7 @@ Others can be added without changing the rest of the plugin.
 | Reply on a topic the user follows (authors follow their own topics) | NodeBB core | on |
 | Ticket stage change: received, in progress, answered, closed | [Shotef](https://github.com/emotochat-droid/nodebb-shotef) | on |
 | Shotef team notices: assigned to you, handover, help wanted, passed to your team | Shotef | on |
+| Service desk request received (with its key, e.g. IT-12) | [Service Desk](https://github.com/heknon/nodebb-servicedesk) | on |
 | Mention | NodeBB core | on |
 | New topic in a followed category | NodeBB core | off |
 | Anything else | — | off |
